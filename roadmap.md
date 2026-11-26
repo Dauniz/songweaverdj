@@ -1,4 +1,5 @@
 # Roadmap
+- [x] Save the [native Apple Music and SoundCloud blueprint](docs/native-music-providers.md): authentication, canonical track matching, provider-neutral playback, migration seams and real-device acceptance gates; no live behavior changes.
 - [x] Replace deprecated text model with supported Gemini Flash; 52 isolated tests and live synthetic JSON/six-song tool checks passed without Spotify commands or user-memory writes.
 - [x] Keep session chat and original prompt playlist in a bounded history, restore on resume, and rebalance the steering heading; verified prompt, steering, end, resume and reload signed-in.
 - [x] Complete the approved Songweaver interaction and motion overhaul while preserving its black, green, pink, Syne and Manrope identity.
